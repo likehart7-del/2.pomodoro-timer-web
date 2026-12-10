@@ -1,0 +1,102 @@
+:root {
+  --bg: #fdf3ee;
+  --card: #ffffff;
+  --text: #2d2a32;
+  --muted: #8a8590;
+  --primary: #e5533d;
+  --primary-hover: #cf4430;
+  --border: #e6d6cf;
+  --radius: 20px;
+  --shadow: 0 10px 30px rgba(229, 83, 61, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 28px 36px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 28px;
+}
+
+/* 입력 영역 */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.field-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.field-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.2s;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* 설정 완료 버튼 */
+.btn-done {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-done:hover {
+  background: var(--primary-hover);
+}
+
+.btn-done:active {
+  transform: scale(0.97);
+}
+
+.btn-done:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
