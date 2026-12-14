@@ -71,3 +71,17 @@ settingsButton.onclick = function () {
 };
 
 render();
+
+// 현재 시간을 "HH:MM:SS" 형식으로 1초마다 표시
+const currentTimeDisplay = document.querySelector(".current-time");
+
+function renderCurrentTime() {
+  const now = new Date();
+  const hours = String(now.getHours()).padStart(2, "0");
+  const minutes = String(now.getMinutes()).padStart(2, "0");
+  const seconds = String(now.getSeconds()).padStart(2, "0");
+  currentTimeDisplay.textContent = `${hours}:${minutes}:${seconds}`;
+}
+
+renderCurrentTime();
+setInterval(renderCurrentTime, 1000);
